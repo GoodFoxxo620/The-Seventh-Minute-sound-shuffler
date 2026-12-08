@@ -19,7 +19,7 @@ the process faster and to learn along the way, it's just a little dream i wanted
 
 as the previous mod, source file is also available so you can snoop around!
 
-warning: this mod WILL make you paranoid and that is the point of the mod, if you don't like being paranoid, please do not install this!! 
+*warning: this mod WILL make you paranoid and that is the point of the mod, if you don't like being paranoid, please do not install this!!*
 
 ***How to install:*** just put it in your Mods folder when you have any Modoader installed, NFC already has Modloader baked into it so you don't have to download anything seperately if you use NFC.
 
