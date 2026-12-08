@@ -1,4 +1,4 @@
-# The-Sevent-Minute-sound-shuffler-
+# The-Sevenh-Minute-sound-shuffler-
 
 running on just 16 lines of code and made in about 8 hours!
 
