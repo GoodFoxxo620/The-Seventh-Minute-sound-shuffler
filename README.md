@@ -16,3 +16,5 @@ and allongside that just bug fix, such as pasting the crash log in so it could t
 
 And still i will not fault you if you do not want to use this cuz of that, probably 99% of this is actually coded by me but assisted with GPT, i simply used a model to make
 the process faster and to learn along the way, it's just a little dream i wanted to make come true and share with everyone else as well.
+
+warning: this mod WILL make you paranoid, if you don't like being paranoid, please do not install this!!
