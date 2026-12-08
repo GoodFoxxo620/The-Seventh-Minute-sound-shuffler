@@ -21,4 +21,6 @@ as the previous mod, source file is also available so you can snoop around!
 
 warning: this mod WILL make you paranoid and that is the point of the mod, if you don't like being paranoid, please do not install this!! 
 
+***How to install:*** just put it in your Mods folder when you have any Modoader installed, NFC already has Modloader baked into it so you don't have to download anything seperately if you use NFC.
+
 <img width="512" height="512" alt="speaker-high-volume-qxxo6u1291xtx0l3iqinh" src="https://github.com/user-attachments/assets/aeade2e4-ce84-425a-8c7c-add2ee61e781" />
